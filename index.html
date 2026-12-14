@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Live de Lançamento Excalibur</title>
-  <meta name="description" content="Live de Lançamento da Excalibur Fitness no Instagram: 09/11 às 19h. Novidades em primeira mão e condições exclusivas de lançamento. Entre no Grupo VIP do WhatsApp." />
+  <title>Grupo VIP Excalibur Fitness</title>
+  <meta name="description" content="Entre no Grupo VIP da Excalibur Fitness no WhatsApp: lançamentos e novidades em primeira mão e condições exclusivas para membros. Gratuito." />
   <meta name="theme-color" content="#050505" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <meta property="og:title" content="Live de Lançamento Excalibur Fitness • 09/11 às 19h" />
-  <meta property="og:description" content="Novidades em primeira mão e condições exclusivas de lançamento. Entre no Grupo VIP do WhatsApp." />
+  <meta property="og:title" content="Grupo VIP Excalibur Fitness" />
+  <meta property="og:description" content="Lançamentos e novidades em primeira mão e condições exclusivas para membros. Entre no Grupo VIP do WhatsApp." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lp-excalibur-ten.vercel.app/" />
   <meta property="og:site_name" content="Excalibur Fitness" />
   <meta property="og:locale" content="pt_BR" />
-  <meta property="og:image" content="https://lp-excalibur-ten.vercel.app/assets/og-image.jpg" />
+  <meta property="og:image" content="https://lp-excalibur-ten.vercel.app/assets/og-vip.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Live de Lançamento Excalibur Fitness, 09/11 às 19h, ao vivo no Instagram" />
+  <meta property="og:image:alt" content="Grupo VIP Excalibur Fitness no WhatsApp" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -195,7 +195,7 @@
       background: radial-gradient(circle at var(--gx, 30%) var(--gy, 20%), rgba(255,255,255,0.35), transparent 45%); }
     .t-top { padding: 26px 26px 22px; position: relative; }
     .t-head { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
-    .t-head .t-live { display: inline-flex; align-items: center; gap: 7px; color: #ffd0d3; }
+    .t-head .t-live { display: inline-flex; align-items: center; gap: 7px; color: var(--gold-light); }
     .t-title { font-size: 76px; line-height: 0.86; margin: 18px 0 4px; }
     .t-title span { display: block; }
     .t-title .gold-text { padding-bottom: 0.2em; margin-bottom: -0.2em; }
@@ -204,16 +204,14 @@
     .t-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 22px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
     .t-grid div { background: #0c0b09; padding: 12px 14px; }
     .t-grid small { display: block; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
-    .t-grid strong { font-size: 16px; font-weight: 700; }
+    .t-grid strong { font-size: 15px; font-weight: 700; }
     .t-perf { position: absolute; left: 22px; right: 22px; bottom: var(--cut); border-top: 2px dashed rgba(242,193,78,0.3); }
     .t-bottom { height: var(--cut); padding: 16px 22px 18px; display: flex; flex-direction: column; justify-content: center; }
     .t-bottom p { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; text-align: center; }
-    .countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-    .cd { text-align: center; border-radius: 12px; padding: 8px 0 6px; background: rgba(242,193,78,0.07); border: 1px solid rgba(242,193,78,0.18); overflow: hidden; }
-    .cd b { display: block; font-family: "Bebas Neue", sans-serif; font-weight: 400; font-size: 38px; line-height: 1; color: var(--gold); }
-    .cd b.tick { animation: tick .45s var(--ease); }
-    @keyframes tick { from { transform: translateY(-60%); opacity: 0; } to { transform: none; opacity: 1; } }
-    .cd span { font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+    .perks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .perk { display: flex; flex-direction: column; align-items: center; gap: 6px; border-radius: 12px; padding: 10px 4px 8px; background: rgba(242,193,78,0.07); border: 1px solid rgba(242,193,78,0.18); }
+    .perk svg { width: 22px; height: 22px; color: var(--gold); }
+    .perk span { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text); }
 
     /* Entrada do hero */
     .in-hero { opacity: 0; transform: translateY(26px); animation: rise 1s var(--ease) forwards; }
@@ -261,7 +259,6 @@
       .hide-sm { display: none !important; }
       .show-sm { display: inline !important; }
       .chip { font-size: 13px; padding: 8px 12px; }
-      .cd b { font-size: 30px; }
       .lead { font-size: 14.5px; }
       .eyebrow { letter-spacing: .18em; font-size: 10px; }
       .eyebrow::before, .eyebrow::after { width: 18px; }
@@ -319,7 +316,7 @@
   <header id="top">
     <div class="wrap nav">
       <div class="nav-right">
-        <span class="live-pill"><span class="dot"></span> Live 09/11 • 19h</span>
+        <span class="live-pill"><span class="dot"></span> Grupo VIP aberto</span>
         <a class="btn-mini js-wa" href="https://chat.whatsapp.com/H6RvQedN1mZ69IzcaijAS8?s=sw&amp;p=a&amp;iam=2" target="_blank" rel="noopener">
           <svg><use href="#i-wa"/></svg> Grupo VIP
         </a>
@@ -333,20 +330,20 @@
       <div class="wrap hero-grid">
         <div class="hero-left">
           <img class="hero-logo in-hero" style="animation-delay:.05s" src="assets/logo.webp" alt="Excalibur Fitness" width="702" height="348" />
-          <div class="eyebrow in-hero" style="animation-delay:.12s">apresenta</div>
-          <h1 class="title display" aria-label="Live de Lançamento">
-            <span class="row js-split" data-base=".15">Live de</span>
-            <span class="row gold js-split" data-base=".35" data-gold>Lançamento</span>
+          <div class="eyebrow in-hero" style="animation-delay:.12s">Acesso exclusivo</div>
+          <h1 class="title display" aria-label="Grupo VIP">
+            <span class="row js-split" data-base=".15">Grupo</span>
+            <span class="row gold js-split" data-base=".35" data-gold>VIP</span>
           </h1>
           <div class="meta in-hero" style="animation-delay:.75s">
-            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> <span><span class="hide-sm">Segunda, </span>09/11<span class="show-sm"> às 19h</span></span></span>
-            <span class="chip hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 19h (Brasília)</span>
-            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg> Ao vivo no Instagram</span>
+            <span class="chip"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg> No WhatsApp</span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg> Primeira mão</span>
+            <span class="chip hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.6a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg> Condições exclusivas</span>
           </div>
           <p class="lead in-hero" style="animation-delay:.9s">
-            A Excalibur Fitness vai apresentar <strong>seus lançamentos em primeira mão</strong>, com
-            <strong>condições exclusivas de lançamento</strong> só durante a live. Será <strong>no Instagram</strong>:
-            entre no Grupo VIP do WhatsApp e receba o aviso na hora de começar.
+            Faça parte do <strong>Grupo VIP da Excalibur Fitness</strong> no WhatsApp e receba
+            <strong>lançamentos e novidades em primeira mão</strong>, além de <strong>condições exclusivas</strong>
+            para quem está no grupo.
           </p>
           <div class="cta-wrap in-hero" style="animation-delay:1.05s">
             <a class="cta js-wa" href="https://chat.whatsapp.com/H6RvQedN1mZ69IzcaijAS8?s=sw&amp;p=a&amp;iam=2" target="_blank" rel="noopener">
@@ -359,7 +356,7 @@
           <div class="trust in-hero" style="animation-delay:1.2s">
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 100% gratuito</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Só avisos, sem spam</span>
-            <span class="hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Entrada em segundos</span>
+            <span class="hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Saia quando quiser</span>
           </div>
         </div>
 
@@ -372,24 +369,23 @@
             <div class="ticket">
               <div class="t-glare"></div>
               <div class="t-top">
-                <div class="t-head"><span>Convite VIP</span><span class="t-live"><span class="dot"></span> Ao vivo</span></div>
-                <div class="t-title display"><span>Live de</span><span class="gold-text">Lançamento</span></div>
+                <div class="t-head"><span>Convite VIP</span><span class="t-live">Exclusivo</span></div>
+                <div class="t-title display"><span>Grupo</span><span class="gold-text">VIP</span></div>
                 <div class="t-sub">Excalibur Fitness</div>
                 <div class="t-grid">
-                  <div><small>Data</small><strong>09/11</strong></div>
-                  <div><small>Horário</small><strong>19h</strong></div>
-                  <div><small>Onde</small><strong>Instagram</strong></div>
+                  <div><small>Onde</small><strong>WhatsApp</strong></div>
                   <div><small>Acesso</small><strong>Gratuito</strong></div>
+                  <div><small>Novidades</small><strong>Em primeira mão</strong></div>
+                  <div><small>Condições</small><strong>Exclusivas</strong></div>
                 </div>
               </div>
               <div class="t-perf"></div>
               <div class="t-bottom">
-                <p id="cd-title">A live começa em</p>
-                <div class="countdown" role="timer">
-                  <div class="cd"><b id="cd-d">00</b><span>Dias</span></div>
-                  <div class="cd"><b id="cd-h">00</b><span>Horas</span></div>
-                  <div class="cd"><b id="cd-m">00</b><span>Min</span></div>
-                  <div class="cd"><b id="cd-s">00</b><span>Seg</span></div>
+                <p>O que você recebe no grupo</p>
+                <div class="perks">
+                  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>Lançamentos</span></div>
+                  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.6a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg><span>Condições</span></div>
+                  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Avisos</span></div>
                 </div>
               </div>
             </div>
@@ -405,7 +401,6 @@
   <script>
     /* ===================== CONFIGURAÇÃO ===================== */
     const WHATSAPP_LINK = "https://chat.whatsapp.com/H6RvQedN1mZ69IzcaijAS8?s=sw&p=a&iam=2";
-    const LIVE_DATE = "2026-11-09T19:00:00-03:00"; // 09/11 às 19h (Brasília)
     /* ======================================================== */
 
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -414,7 +409,7 @@
       a.href = WHATSAPP_LINK;
       // Evento de Lead no Meta Pixel ao clicar em qualquer botão do Grupo VIP
       a.addEventListener("click", () => {
-        if (typeof fbq === "function") fbq("track", "Lead", { content_name: "Grupo VIP - Live de Lançamento 09/11" });
+        if (typeof fbq === "function") fbq("track", "Lead", { content_name: "Grupo VIP Excalibur Fitness" });
       });
     });
     $("year").textContent = new Date().getFullYear();
@@ -431,20 +426,6 @@
         row.appendChild(s);
       });
     });
-
-    // Contagem regressiva
-    const end = new Date(LIVE_DATE).getTime();
-    const cells = [$("cd-d"), $("cd-h"), $("cd-m"), $("cd-s")];
-    const pad = n => String(n).padStart(2, "0");
-    function tick() {
-      const ms = Math.max(0, end - Date.now());
-      const v = [Math.floor(ms / 864e5), Math.floor(ms / 36e5) % 24, Math.floor(ms / 6e4) % 60, Math.floor(ms / 1e3) % 60].map(pad);
-      cells.forEach((c, i) => {
-        if (c.textContent !== v[i]) { c.textContent = v[i]; c.classList.remove("tick"); void c.offsetWidth; c.classList.add("tick"); }
-      });
-      if (ms === 0) $("cd-title").textContent = "Estamos ao vivo! Entre no grupo";
-    }
-    tick(); setInterval(tick, 1000);
 
     // Ingresso 3D: inclina com o mouse (desktop) ou flutua (celular)
     const ticket = $("ticket"), glare = ticket.querySelector(".t-glare"), visual = $("visual");
